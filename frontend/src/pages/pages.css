@@ -1,0 +1,335 @@
+/* HOME PAGE CONTAINER */
+.home-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    overflow-y: auto;
+    background: var(--bg-dark);
+    color: var(--text-main);
+    padding: 60px 20px;
+    box-sizing: border-box;
+}
+
+.home-content-wrapper {
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* HEADER */
+.home-header {
+    text-align: center;
+}
+
+.home-title {
+    font-size: 3em;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin: 0 0 10px 0;
+    background: linear-gradient(135deg, var(--accent) 0%, #3e4c70 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.home-subtitle {
+    color: var(--text-sub);
+    font-size: 1.1em;
+    font-weight: 400;
+}
+
+/* CONTROLS (Buttons) */
+.controls-area {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.btn-ctrl {
+    padding: 14px 32px;
+    border-radius: 12px;
+    font-size: 1.05em;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: all 0.2s ease;
+    border: 1px solid transparent;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-ctrl.start {
+    background: var(--accent);
+    color: #fff;
+    /* Dark text on blue accent for contrast */
+}
+
+.btn-ctrl.start:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(122, 162, 247, 0.25);
+}
+
+.btn-ctrl.start:disabled {
+    opacity: 0.7;
+    cursor: wait;
+    transform: none;
+    box-shadow: none;
+}
+
+.btn-ctrl.stop {
+    background: rgba(247, 118, 142, 0.1);
+    color: var(--error);
+    border-color: var(--error);
+}
+
+.btn-ctrl.stop:hover {
+    background: var(--error);
+    color: #fff;
+}
+
+/* CONFIGURATION PANEL */
+.config-panel {
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.config-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.config-title {
+    margin: 0;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: var(--text-main);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.status-badge {
+    font-size: 0.8em;
+    padding: 4px 10px;
+    border-radius: 20px;
+    background: rgba(158, 206, 106, 0.1);
+    color: var(--success);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.status-badge.saving {
+    background: rgba(122, 162, 247, 0.1);
+    color: var(--accent);
+}
+
+.config-section {
+    margin-bottom: 30px;
+}
+
+.config-section:last-child {
+    margin-bottom: 0;
+}
+
+.section-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--accent);
+    font-size: 0.9em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+}
+
+/* FORM ELEMENTS */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-label {
+    font-size: 0.9em;
+    color: var(--text-main);
+    font-weight: 500;
+}
+
+.input-hint {
+    font-size: 0.75em;
+    color: var(--text-sub);
+}
+
+.input-field {
+    background: var(--bg-node);
+    /* Darker background for input */
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+    color: var(--text-main);
+    font-family: inherit;
+    font-size: 0.95em;
+    transition: border-color 0.2s;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+/* TOGGLE */
+.toggle-switch {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 0.85em;
+    color: var(--text-sub);
+}
+
+.toggle-switch input {
+    accent-color: var(--accent);
+    width: 16px;
+    height: 16px;
+}
+
+.toggle-switch.active {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+/* VISUALIZER */
+.viz-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.viz-header {
+    height: 60px;
+    background: var(--bg-panel);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    gap: 20px;
+    z-index: 10;
+}
+
+.control-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-toggle {
+    background: transparent;
+    color: var(--text-sub);
+    border: 1px solid transparent;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.85em;
+    transition: all 0.2s;
+}
+
+.btn-toggle:hover {
+    color: var(--text-main);
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.btn-toggle.active {
+    background: var(--accent);
+    color: #fff;
+    /* Dark text on accent */
+    box-shadow: 0 0 10px rgba(127, 176, 224, 0.4);
+}
+
+.btn-toggle.secondary {
+    border: 1px solid var(--border);
+    background: var(--bg-dark);
+}
+
+.btn-toggle.secondary:hover {
+    border-color: var(--text-sub);
+}
+
+.btn-toggle.secondary.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+}
+
+.search-box {
+    position: relative;
+    width: 250px;
+}
+
+.search-input {
+    width: 100%;
+    background: var(--bg-dark);
+    border: 1px solid var(--border);
+    color: var(--text-main);
+    padding: 8px 12px;
+    border-radius: 6px;
+    outline: none;
+    font-size: 0.9em;
+    font-family: inherit;
+    transition: border-color 0.2s;
+}
+
+.search-input:focus {
+    border-color: var(--accent);
+}
+
+.suggestions {
+    position: absolute;
+    top: 110%;
+    left: 0;
+    width: 100%;
+    width: 100%;
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    z-index: 100;
+    max-height: 300px;
+    overflow-y: auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.suggestion-item {
+    padding: 10px 12px;
+    cursor: pointer;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    color: var(--text-main);
+    font-size: 0.85em;
+    transition: background 0.1s;
+}
+
+.suggestion-item:hover {
+    background: rgba(127, 176, 224, 0.2);
+    color: var(--text-main);
+    padding-left: 16px;
+    /* Subtle slide effect */
+}

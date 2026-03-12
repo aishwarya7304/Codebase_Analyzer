@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+websockets
+pydantic
+pyyaml
+requests
+pytest
+pytest-asyncio
+httpx
+tree-sitter
+tree-sitter-python
+tree-sitter-javascript
+tree-sitter-typescript
+google-generativeai
+networkx
+
+

@@ -1,0 +1,32 @@
+:root {
+  --bg-dark: #fffbf2;
+  --bg-panel: #fff0e0;
+  --bg-node: #ffffff;
+  --accent: #8d6e63;
+  --text-main: #3e4c70;
+  --text-sub: #7a8ba6;
+  --border: #e6dcc8;
+  --trace-color: #5d4037;
+  --trace-bg: rgba(93, 64, 55, 0.15);
+  --error: #f7768e;
+  --success: #9ece6a;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: monospace;
+  overflow: hidden;
+}
+
+/* UTILITIES */
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}

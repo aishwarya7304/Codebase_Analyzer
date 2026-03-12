@@ -1,0 +1,509 @@
+{
+  "metadata": {
+    "generated_at": "2026-01-03T18:39:01.247245",
+    "node_count": 36,
+    "edge_count": 27,
+    "cycles_count": 0
+  },
+  "nodes": [
+    {
+      "id": "test_chunker.py",
+      "file_id": "test_chunker.py",
+      "content_hash": "22b0913ab7e5e9fc75acfffc99a8a48c0aededb5",
+      "loc": 35,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.759183"
+    },
+    {
+      "id": "config.py",
+      "file_id": "config.py",
+      "content_hash": "dcdf62e3cd24f21d912c2421b9e9f67fb3f5e06d",
+      "loc": 18,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.760051"
+    },
+    {
+      "id": "test_linker.py",
+      "file_id": "test_linker.py",
+      "content_hash": "b4cdd44d01f4f9504021bf21c78c4584be4ddda4",
+      "loc": 33,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.760750"
+    },
+    {
+      "id": "test_llm_connection.py",
+      "file_id": "test_llm_connection.py",
+      "content_hash": "6811df66a13f164e8d23b642a91b618d54257777",
+      "loc": 17,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.761567"
+    },
+    {
+      "id": "test_scanner.py",
+      "file_id": "test_scanner.py",
+      "content_hash": "9c00da45db1926613929f1e0e2aa4b56e377e293",
+      "loc": 22,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.762996"
+    },
+    {
+      "id": "test_till_connections.py",
+      "file_id": "test_till_connections.py",
+      "content_hash": "a8278c00cc631e9e555660d666e059f07b3b7be1",
+      "loc": 44,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.765858"
+    },
+    {
+      "id": "map_code.py",
+      "file_id": "map_code.py",
+      "content_hash": "3871b5dd0956a981f93eeedbef26ee6128e2d3aa",
+      "loc": 100,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.766605"
+    },
+    {
+      "id": "long.py",
+      "file_id": "long.py",
+      "content_hash": "7ceb86425c1953a7193a9f31edce6116ca19dfe9",
+      "loc": 1046,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.767974"
+    },
+    {
+      "id": "main.py",
+      "file_id": "main.py",
+      "content_hash": "bbd40d30513ee100528323e501317ed9c865cbb5",
+      "loc": 65,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.768658"
+    },
+    {
+      "id": "test_storage_tool.py",
+      "file_id": "test_storage_tool.py",
+      "content_hash": "7b993c9f6bafe1310bbc32c39a6df83c3ce20e6f",
+      "loc": 64,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.769245"
+    },
+    {
+      "id": "MIDDLEWARE/test_orchestrator.py",
+      "file_id": "MIDDLEWARE/test_orchestrator.py",
+      "content_hash": "deb2a43d4a43b191f96a9c02518737fa7aa117fb",
+      "loc": 37,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.769827"
+    },
+    {
+      "id": "MIDDLEWARE/README.md",
+      "file_id": "MIDDLEWARE/README.md",
+      "content_hash": "bb55c6ac33ec13f350e65dbd19d9b5ac7a0875c0",
+      "loc": 78,
+      "extension": ".md",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.770352"
+    },
+    {
+      "id": "MIDDLEWARE/orchestrator.py",
+      "file_id": "MIDDLEWARE/orchestrator.py",
+      "content_hash": "4ccc6277fd11bf32d3afb84e604a21eb4a2bc85d",
+      "loc": 38,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.772973"
+    },
+    {
+      "id": ".pytest_cache/README.md",
+      "file_id": ".pytest_cache/README.md",
+      "content_hash": "54be9e578952c88d983b7d92c5f96579869575a3",
+      "loc": 8,
+      "extension": ".md",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.773614"
+    },
+    {
+      "id": "LINKER/__init__.py",
+      "file_id": "LINKER/__init__.py",
+      "content_hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "loc": 0,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.774066"
+    },
+    {
+      "id": "LINKER/core.py",
+      "file_id": "LINKER/core.py",
+      "content_hash": "4652cb05e7a809efe428f88d7ff6bf9cd7324eee",
+      "loc": 52,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.774922"
+    },
+    {
+      "id": "LINKER/README.md",
+      "file_id": "LINKER/README.md",
+      "content_hash": "31c7fa3a9c72e9d4f105889f21094ebf4158224f",
+      "loc": 72,
+      "extension": ".md",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.776016"
+    },
+    {
+      "id": "LINKER/engine.py",
+      "file_id": "LINKER/engine.py",
+      "content_hash": "b2bec34fa9539a362b59b7edeb59d157730704c6",
+      "loc": 50,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.777247"
+    },
+    {
+      "id": "LINKER/resolvers/node_common.py",
+      "file_id": "LINKER/resolvers/node_common.py",
+      "content_hash": "078433207c1bc5bdebbe83832183ae9367e2f1fe",
+      "loc": 36,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.778062"
+    },
+    {
+      "id": "LINKER/resolvers/python.py",
+      "file_id": "LINKER/resolvers/python.py",
+      "content_hash": "85f3616a86a3faed2a0fca6cfe566d14038acdb7",
+      "loc": 46,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.781564"
+    },
+    {
+      "id": "LLM_CONNECTION/bridge.py",
+      "file_id": "LLM_CONNECTION/bridge.py",
+      "content_hash": "328af64f332fe13f5f573986927f6ed9cb341eb6",
+      "loc": 36,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.782457"
+    },
+    {
+      "id": "LLM_CONNECTION/__init__.py",
+      "file_id": "LLM_CONNECTION/__init__.py",
+      "content_hash": "3f08cfb3e15725b07108ff87610dde4042bb7176",
+      "loc": 1,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.784263"
+    },
+    {
+      "id": "LLM_CONNECTION/ollama_helper.py",
+      "file_id": "LLM_CONNECTION/ollama_helper.py",
+      "content_hash": "dd97b14d2fda00396e40bef156575252d448d92d",
+      "loc": 18,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.785960"
+    },
+    {
+      "id": "LLM_CONNECTION/cloud_helper.py",
+      "file_id": "LLM_CONNECTION/cloud_helper.py",
+      "content_hash": "1da847a4db9b4d5255b6e138b025908fedaf63cc",
+      "loc": 21,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.787094"
+    },
+    {
+      "id": "CHUNKER/chunker.py",
+      "file_id": "CHUNKER/chunker.py",
+      "content_hash": "9ba128be219a5aca5eebd2492f5d6ea2e2d082c7",
+      "loc": 117,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.788147"
+    },
+    {
+      "id": "CHUNKER/__init__.py",
+      "file_id": "CHUNKER/__init__.py",
+      "content_hash": "97efdbecaf23e9d8b450d44610cc0235a6b14972",
+      "loc": 1,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.791379"
+    },
+    {
+      "id": "CHUNKER/README.md",
+      "file_id": "CHUNKER/README.md",
+      "content_hash": "ef336faaaa56e8fa0fcd9f5f3535051d12067b1d",
+      "loc": 87,
+      "extension": ".md",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.792738"
+    },
+    {
+      "id": "CHUNKER/language_rules.py",
+      "file_id": "CHUNKER/language_rules.py",
+      "content_hash": "490cc63286a33c426b7838ec01d7735dc63f3536",
+      "loc": 251,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.796676"
+    },
+    {
+      "id": "SCANNER/__init__.py",
+      "file_id": "SCANNER/__init__.py",
+      "content_hash": "5fead938d61a9498cb61aa089968d629470fbf85",
+      "loc": 6,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.798979"
+    },
+    {
+      "id": "SCANNER/README.md",
+      "file_id": "SCANNER/README.md",
+      "content_hash": "7c25d96827126dc4be30837056a15637930925d8",
+      "loc": 45,
+      "extension": ".md",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.800367"
+    },
+    {
+      "id": "SCANNER/indexer.py",
+      "file_id": "SCANNER/indexer.py",
+      "content_hash": "8f4e51e8af1059c63764169b1993fca98edd77b7",
+      "loc": 71,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.801498"
+    },
+    {
+      "id": "STORAGE_TOOL/__init__.py",
+      "file_id": "STORAGE_TOOL/__init__.py",
+      "content_hash": "cee458117429605c5f0059321441891c9a3b06e5",
+      "loc": 5,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.809961"
+    },
+    {
+      "id": "STORAGE_TOOL/README.md",
+      "file_id": "STORAGE_TOOL/README.md",
+      "content_hash": "4729a3eb3453287ad7aea142c7d86ba355e07049",
+      "loc": 99,
+      "extension": ".md",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.813185"
+    },
+    {
+      "id": "STORAGE_TOOL/test_storage.py",
+      "file_id": "STORAGE_TOOL/test_storage.py",
+      "content_hash": "97748f3b1409fedd2a6f029a1d79e8647645e400",
+      "loc": 36,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.814872"
+    },
+    {
+      "id": "STORAGE_TOOL/manager.py",
+      "file_id": "STORAGE_TOOL/manager.py",
+      "content_hash": "61e29a86892c39a7a864ffc3829713b9988a6c2e",
+      "loc": 57,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.816086"
+    },
+    {
+      "id": "STORAGE_TOOL/schema.py",
+      "file_id": "STORAGE_TOOL/schema.py",
+      "content_hash": "7855a229f2b17c98588a2e2fb7f013d981312d25",
+      "loc": 21,
+      "extension": ".py",
+      "status": "mapped",
+      "last_updated": "2026-01-03 18:08:57.817244"
+    }
+  ],
+  "links": [
+    {
+      "source": "test_chunker.py",
+      "target": "CHUNKER/__init__.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "test_linker.py",
+      "target": "LINKER/core.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "test_llm_connection.py",
+      "target": "LLM_CONNECTION/__init__.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "test_scanner.py",
+      "target": "SCANNER/__init__.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "test_till_connections.py",
+      "target": "SCANNER/indexer.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "test_till_connections.py",
+      "target": "MIDDLEWARE/orchestrator.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "test_till_connections.py",
+      "target": "LINKER/core.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "main.py",
+      "target": "STORAGE_TOOL/manager.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "main.py",
+      "target": "SCANNER/indexer.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "main.py",
+      "target": "LINKER/core.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "main.py",
+      "target": "CHUNKER/chunker.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "main.py",
+      "target": "MIDDLEWARE/orchestrator.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "main.py",
+      "target": "config.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "test_storage_tool.py",
+      "target": "MIDDLEWARE/orchestrator.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "MIDDLEWARE/test_orchestrator.py",
+      "target": "MIDDLEWARE/orchestrator.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "MIDDLEWARE/orchestrator.py",
+      "target": "STORAGE_TOOL/manager.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "LINKER/core.py",
+      "target": "STORAGE_TOOL/manager.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "LINKER/core.py",
+      "target": "LINKER/engine.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "LLM_CONNECTION/bridge.py",
+      "target": "LLM_CONNECTION/ollama_helper.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "LLM_CONNECTION/bridge.py",
+      "target": "LLM_CONNECTION/cloud_helper.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "LLM_CONNECTION/__init__.py",
+      "target": "LLM_CONNECTION/bridge.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "CHUNKER/chunker.py",
+      "target": "CHUNKER/language_rules.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "CHUNKER/__init__.py",
+      "target": "CHUNKER/chunker.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "SCANNER/__init__.py",
+      "target": "SCANNER/indexer.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "STORAGE_TOOL/test_storage.py",
+      "target": "STORAGE_TOOL/manager.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "STORAGE_TOOL/manager.py",
+      "target": "STORAGE_TOOL/__init__.py",
+      "type": "file_to_file"
+    },
+    {
+      "source": "STORAGE_TOOL/manager.py",
+      "target": "STORAGE_TOOL/schema.py",
+      "type": "file_to_file"
+    }
+  ],
+  "analysis": {
+    "cycles": [],
+    "hubs": [
+      [
+        "MIDDLEWARE/orchestrator.py",
+        4
+      ],
+      [
+        "STORAGE_TOOL/manager.py",
+        4
+      ],
+      [
+        "LINKER/core.py",
+        3
+      ],
+      [
+        "SCANNER/indexer.py",
+        3
+      ],
+      [
+        "CHUNKER/chunker.py",
+        2
+      ]
+    ],
+    "orphans": [
+      "map_code.py",
+      "long.py",
+      "MIDDLEWARE/README.md",
+      ".pytest_cache/README.md",
+      "LINKER/__init__.py",
+      "LINKER/README.md",
+      "LINKER/resolvers/node_common.py",
+      "LINKER/resolvers/python.py",
+      "CHUNKER/README.md",
+      "SCANNER/README.md",
+      "STORAGE_TOOL/README.md"
+    ]
+  }
+}

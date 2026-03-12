@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+venv/
+
+# Environment and Logs
+.DS_Store
+excalidraw/
+
+# Python
+__pycache__/
+*.pyc
+
+# Application Data
+# Specific Files (Legacy / Utilities)
+map_code.py
+readDB.py
+config.py
+ideas.txt
+file_map.txt
+DEBUG_FILES/
+*.db
+*.log
+
+backend/modules/.DS_Store
+codebase_graph.db
+debug_linker.db
+debug_linker.log
+user_settings.json
+DEBUG_FILES/main.py
+DEBUG_FILES/utils.py
+frontend/public/graph.json
+tests/repro_robustness_comprehensive/test_robustness_comprehensive.db
+tests/repro_robustness_comprehensive/test_runner.py
+tests/repro_robustness_comprehensive/backend/modules/wildcard_source.py
+tests/repro_robustness_comprehensive/backend/modules/wildcard_target.py
+tests/repro_robustness_comprehensive/backend/modules/linker/core.py
+tests/repro_robustness_comprehensive/backend/modules/linker/engine.py
+tests/repro_robustness_comprehensive/frontend/src/App.jsx
+tests/repro_robustness_comprehensive/frontend/src/components/Sidebar.jsx
